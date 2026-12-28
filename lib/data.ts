@@ -430,6 +430,7 @@ export type SampleGuide = {
   slug: string;
   title: string;
   category: "Poultry" | "Cattle" | "Aquaculture" | "Pet Care" | "Nutrition";
+  showInLibrary?: boolean;
   readTime: string;
   description: string;
   image: ImageAsset;
@@ -535,6 +536,7 @@ export const sampleGuides: SampleGuide[] = [
     slug: "nutrition-plan-conversation",
     title: "Starting a practical animal nutrition conversation",
     category: "Cattle",
+    showInLibrary: false,
     readTime: "5 min read",
     description: "Gather context to discuss feeding needs with an animal-health professional.",
     image: images.products.nutrition,

@@ -9,15 +9,12 @@ import {
   Cow,
   Dog,
   Facebook,
-  Fish,
-  Horse,
   Instagram,
   Linkedin,
   MapPin,
   Mail,
   MessageCircle,
   PhoneCall,
-  Sheep,
   Stethoscope,
 } from "@/components/icons";
 import type { IconProps } from "@/components/icons";
@@ -42,12 +39,8 @@ async function CurrentYear() {
 
 const speciesLinks: SpeciesLink[] = [
   { label: "Poultry", href: "/species/poultry", icon: Chicken },
-  { label: "Cattle", href: "/species/cattle", icon: Cow },
-  { label: "Buffalo", href: "/species/buffalo", icon: Cow },
-  { label: "Goats & sheep", href: "/species/goat-sheep", icon: Sheep },
-  { label: "Aquaculture", href: "/species/aquaculture", icon: Fish },
-  { label: "Pet care", href: "/species/pet-care", icon: Dog },
-  { label: "Equine", href: "/species/equine", icon: Horse },
+  { label: "Dairy", href: "/species/cattle", icon: Cow },
+  { label: "Pet Care", href: "/species/pet-care", icon: Dog },
 ];
 
 const solutionLinks: FooterLink[] = [

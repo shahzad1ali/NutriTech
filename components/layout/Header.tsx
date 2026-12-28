@@ -13,10 +13,7 @@ import {
   Close,
   Cow,
   Dog,
-  Fish,
-  Horse,
   Leaf,
-  Sheep,
   Shield,
   Stethoscope,
   type IconProps,
@@ -37,11 +34,8 @@ type MenuLink = {
 
 const productLinks: MenuLink[] = [
   { label: "Poultry", description: "Feed Additives and nutrition programs for poultry", icon: Chicken, href: "/species/poultry" },
-  { label: "Cattle & Buffalo", description: "Nutrition support for cattle and buffalo", icon: Cow, href: "/species/cattle" },
-  { label: "Goats & Sheep", description: "Small-ruminant feed and nutrition support", icon: Sheep, href: "/species/goat-sheep" },
-  { label: "Aquaculture", description: "Nutrition programs for aquatic animal systems", icon: Fish, href: "/species/aquaculture" },
+  { label: "Dairy", description: "Nutrition support and feed additives for dairy cattle", icon: Cow, href: "/species/cattle" },
   { label: "Pet Care", description: "Nutrition support for companion animals", icon: Dog, href: "/species/pet-care" },
-  { label: "Equine", description: "Nutrition support for horses and equines", icon: Horse, href: "/species/equine" },
 ];
 
 const solutionLinks: MenuLink[] = [
@@ -316,28 +310,6 @@ export function Header() {
   return (
     <>
       <header className="relative z-50">
-      <div className="bg-ink-100 text-ink-700">
-        <div className="mx-auto flex min-h-12 max-w-7xl items-center justify-between gap-3 px-5 text-xs sm:px-8 lg:px-10">
-          <div className="flex items-center">
-            {/* TODO: replace the region prompt with Nutritech's configured service region. */}
-            <Link
-              className="inline-flex min-h-11 items-center text-ink-600 underline-offset-4 hover:text-brand-700 hover:underline"
-              href="/contact"
-            >
-              Region: Contact us
-            </Link>
-          </div>
-          {/* TODO: Replace this contact-form link with a verified nutrition phone number. */}
-          <Link
-            className="inline-flex min-h-11 items-center gap-2 font-semibold text-ink-800 transition hover:text-brand-700 focus-visible:outline-brand-700"
-            href="/contact"
-          >
-            <Stethoscope aria-hidden="true" className="size-4 text-brand-600" />
-            Talk to a Nutritionist
-          </Link>
-        </div>
-      </div>
-
       <div
         className={cn(
           "sticky top-0 z-50 border-b transition-colors duration-200",

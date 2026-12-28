@@ -9,16 +9,25 @@ import { SmartImage } from "@/components/ui/SmartImage";
 import { sampleGuides, type SampleGuide } from "@/lib/data";
 import { cn } from "@/lib/utils";
 
-const filters = ["All", "Poultry", "Cattle", "Aquaculture", "Pet Care", "Nutrition"] as const;
+const filters = ["All", "Poultry", "Dairy", "Pet care", "Nutrition"] as const;
 type GuideFilter = (typeof filters)[number];
+const guideCategories = {
+  Poultry: "Poultry",
+  Dairy: "Cattle",
+  "Pet care": "Pet Care",
+  Nutrition: "Nutrition",
+} satisfies Record<Exclude<GuideFilter, "All">, SampleGuide["category"]>;
+const libraryGuides = sampleGuides.filter(
+  (guide) => guide.showInLibrary !== false,
+);
 
 export function LibrarySection({ headingAs = "h2" }: { headingAs?: "h1" | "h2" }) {
   const [active, setActive] = useState<GuideFilter>("All");
   const prefersReducedMotion = useReducedMotion();
   const guides = useMemo(
     () => active === "All"
-      ? sampleGuides
-      : sampleGuides.filter((guide: SampleGuide) => guide.category === active),
+      ? libraryGuides
+      : libraryGuides.filter((guide: SampleGuide) => guide.category === guideCategories[active]),
     [active],
   );
 
@@ -78,7 +87,7 @@ export function LibrarySection({ headingAs = "h2" }: { headingAs?: "h1" | "h2" }
               </div>
               <div className="p-6">
                 <div className="flex items-center justify-between gap-3">
-                  <Badge>{guide.category}</Badge>
+                  <Badge>{guide.category === "Cattle" ? "Dairy" : guide.category}</Badge>
                   <span className="text-xs font-medium text-ink-500">{guide.readTime}</span>
                 </div>
                 <h3 className="mt-4 font-heading text-lg font-semibold leading-snug text-brand-500">{guide.title}</h3>

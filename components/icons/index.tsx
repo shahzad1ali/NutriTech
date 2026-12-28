@@ -1,3 +1,6 @@
+"use client";
+
+import { Bird as PhosphorBird, Cow as PhosphorCow } from "@phosphor-icons/react";
 import type { ReactNode, SVGProps } from "react";
 
 export type IconProps = SVGProps<SVGSVGElement>;
@@ -31,22 +34,11 @@ function IconFrame({
 }
 
 export function Cow(props: IconProps) {
-  return (
-    <IconFrame {...props}>
-      <path d="M5 9 2.5 6.5 3 4l4 2M19 9l2.5-2.5L21 4l-4 2" />
-      <path d="M5 8.5A3.5 3.5 0 0 1 8.5 5h7A3.5 3.5 0 0 1 19 8.5v6A4.5 4.5 0 0 1 14.5 19h-5A4.5 4.5 0 0 1 5 14.5zM8 10h.01M16 10h.01M9 15h6" />
-      <path d="M9 19v2m6-2v2M5 11H3.5a1.5 1.5 0 0 0 0 3H5m14-3h1.5a1.5 1.5 0 0 1 0 3H19" />
-    </IconFrame>
-  );
+  return <PhosphorCow {...props} weight="fill" />;
 }
 
 export function Chicken(props: IconProps) {
-  return (
-    <IconFrame {...props}>
-      <path d="M14.5 7a5.5 5.5 0 1 0 2.8 10.2c2.1-1.2 3.2-3.7 2.5-6.1L22 9l-3.2-.3A5.5 5.5 0 0 0 14.5 7Z" />
-      <path d="M10 8.5 8.5 6 11 5l1.5 2.2M10.5 12h.01M7.8 12.5l-4.3 1 3 2.2-.5 3.3 4-2M13 18v2m4-2v2m1-9h.01" />
-    </IconFrame>
-  );
+  return <PhosphorBird {...props} weight="fill" />;
 }
 
 export function Fish(props: IconProps) {

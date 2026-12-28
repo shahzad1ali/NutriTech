@@ -3,8 +3,10 @@
 import { motion, useReducedMotion } from "motion/react";
 import {
   Arrow,
-  Certificate,
+  Cow,
+  HeartPulse,
   Leaf,
+  Package,
   Shield,
   Stethoscope,
 } from "@/components/icons";
@@ -21,19 +23,19 @@ const orbitItems = [
 
 const trustItems = [
   {
-    icon: Leaf,
-    value: "04",
-    label: "areas of care",
+    icon: Package,
+    value: "35+",
+    label: "Total Products",
   },
   {
-    icon: Certificate,
-    value: "05",
-    label: "animal groups",
+    icon: Cow,
+    value: "3",
+    label: "Animal Groups",
   },
   {
     value: "01",
     label: "connected approach",
-    icon: Shield,
+    icon: HeartPulse,
   },
 ];
 
@@ -112,8 +114,8 @@ export function Hero() {
             className="mt-7 max-w-2xl font-heading text-[2.8rem] font-semibold leading-[1.06] tracking-[-0.055em] text-ink-900 sm:text-6xl lg:text-[4.25rem]"
             id="hero-heading"
           >
-            Science-Backed Care{" "}
-            <span className="text-brand-600">for Every Animal</span>
+            Science-Driven Nutrition.{" "}
+            <span className="text-brand-600">Better Animal Performance</span>
           </h1>
           <p className="mt-6 max-w-xl text-base leading-7 text-ink-600 sm:text-lg sm:leading-8">
             Feed additives and thoughtfully designed nutrition programs
@@ -127,14 +129,6 @@ export function Hero() {
               withArrow
             >
               Explore Nutrition Products
-            </Button>
-            <Button
-              className="border border-ink-200 bg-white text-ink-800 hover:border-brand-300 hover:bg-brand-50"
-              href="/contact"
-              size="lg"
-              variant="secondary"
-            >
-              Book a Nutrition Consultation
             </Button>
           </div>
 

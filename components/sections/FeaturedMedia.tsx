@@ -1,9 +1,7 @@
 "use client";
 
-import Link from "next/link";
 import { motion, useReducedMotion } from "motion/react";
 import { useCallback, useState } from "react";
-import { Arrow } from "@/components/icons";
 import { Container } from "@/components/ui";
 import { AccessibleModal } from "@/components/ui/AccessibleModal";
 import { SmartImage } from "@/components/ui/SmartImage";
@@ -61,18 +59,6 @@ export function FeaturedMedia() {
             <p className="mt-5 max-w-xl text-base leading-7 text-ink-600">
               Animal health is shaped by the details of everyday care. We bring clear product information, practical resources and professional conversations together to help people make informed next steps.
             </p>
-            <Link className="mt-7 inline-flex min-h-12 items-center gap-2 rounded-xl border border-brand-800 px-5 text-sm font-semibold text-brand-900 transition hover:bg-brand-900 hover:text-white focus-visible:outline-brand-700" href="/species">
-              Learn More
-              <Arrow aria-hidden="true" className="size-4" />
-            </Link>
-            <Link className="ml-5 inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-brand-800 hover:text-brand-900" href="/species">
-              Explore species
-              <Arrow aria-hidden="true" className="size-4" />
-            </Link>
-            <Link className="mt-3 inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-brand-800 hover:text-brand-900" href="#gallery">
-              View all gallery images
-              <Arrow aria-hidden="true" className="size-4" />
-            </Link>
           </motion.div>
         </div>
       </Container>

@@ -1,15 +1,13 @@
 "use client";
 
 import { motion, useReducedMotion } from "motion/react";
+import Image from "next/image";
 import Link from "next/link";
 import {
   Arrow,
   Chicken,
   Cow,
   Dog,
-  Fish,
-  Horse,
-  Sheep,
 } from "@/components/icons";
 import { Container, SectionHeading } from "@/components/ui";
 import { SmartImage } from "@/components/ui/SmartImage";
@@ -25,28 +23,12 @@ const markets = [
     image: images.species.poultry,
   },
   {
-    title: "Cattle and Buffalo",
+    title: "Dairy",
     slug: "cattle",
     description:
-      "Everyday nutrition and nutrition essentials for large ruminants.",
+      "Nutrition support and essentials for dairy cattle.",
     icon: Cow,
     image: images.species.cattle,
-  },
-  {
-    title: "Goats and Sheep",
-    slug: "goat-sheep",
-    description:
-      "Practical preventive care and feeding support for small ruminants.",
-    icon: Sheep,
-    image: images.species.goatSheep,
-  },
-  {
-    title: "Aquaculture",
-    slug: "aquaculture",
-    description:
-      "Animal-health resources for fish and aquatic production systems.",
-    icon: Fish,
-    image: images.species.aquaculture,
   },
   {
     title: "Pet Care",
@@ -55,14 +37,6 @@ const markets = [
       "Thoughtful health and nutrition options for companion animals.",
     icon: Dog,
     image: images.species.petCare,
-  },
-  {
-    title: "Equine",
-    slug: "equine",
-    description:
-      "Animal nutrition support and nutritional support for horses and equines.",
-    icon: Horse,
-    image: images.species.equine,
   },
 ];
 
@@ -73,15 +47,26 @@ export function MarketsGrid() {
     <section aria-labelledby="markets-heading" className="bg-white py-20 sm:py-28" id="markets">
       <Container>
         <div className="my-5 flex flex-col items-start gap-6 overflow-hidden rounded-[2rem] bg-brand-50 p-5 sm:flex-row sm:items-center sm:justify-between sm:p-7">
-          <p className="max-w-lg text-sm leading-6 text-ink-600">
-            Explore dedicated care information for the species and systems you support.
-          </p>
+          <div className="max-w-lg">
+            <p className="text-xs font-semibold uppercase tracking-[0.15em] text-brand-700">
+              About Nutritech
+            </p>
+            <h2 className="mt-2 font-heading text-xl font-semibold tracking-[-0.035em] text-brand-900 sm:text-2xl">
+              Science and care, working together for animal wellbeing.
+            </h2>
+            <p className="mt-3 text-sm leading-6 text-ink-600">
+              We connect animal-health information, practical resources and
+              professional guidance to support informed care conversations.
+            </p>
+          </div>
           <div className="relative mr-10 h-36 w-full max-w-xs shrink-0">
             <div aria-hidden="true" className="absolute inset-0 translate-x-10 translate-y-10 rounded-2xl bg-brand-300" />
-            <SmartImage
-              asset={images.farm.farm3}
-              className="relative size-full rounded-2xl shadow-md"
+            <Image
+              alt="Portrait placeholder for Dr. Waqar, CEO of Nutritech"
+              className="size-full rounded-2xl object-cover shadow-md"
+              fill
               sizes="(max-width: 640px) 80vw, 320px"
+              src="/images/dr-waqar-placeholder.png"
             />
           </div>
         </div>
